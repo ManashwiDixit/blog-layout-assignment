@@ -1,0 +1,130 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+
+.wrapper{padding:40px 20px;background:#fff;}
+.blog-box{
+  border:1px solid #cfdcff;
+  border-radius:10px;
+  padding:40px;
+  max-width:1200px;
+  margin:auto;
+}
+
+h1{text-align:center;color:#1d2c6b;}
+.desc{text-align:center;max-width:520px;margin:10px auto 20px;color:#5b6a9b;font-size:14px;}
+
+.search-box{text-align:center;margin-bottom:25px;}
+.search-box input{
+  width:280px;padding:8px 14px;border-radius:20px;border:1px solid #cfdcff;
+}
+
+
+.featured{
+  border:1px solid #cfdcff;
+  border-radius:10px;
+  overflow:hidden;
+  background:#fff;
+}
+
+.featured img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+.f-content{padding:18px;}
+.f-content h3{color:#1d2c6b;margin-bottom:8px;}
+.f-content p{font-size:14px;margin-bottom:10px;}
+.f-content a{color:#2b6df5;font-weight:bold;text-decoration:none;}
+.f-content hr{
+  margin:15px 0;
+  border:none;
+  border-top:1px solid #d9e3ff;
+}
+.meta{
+  display:flex;
+  gap:20px;
+  font-size:13px;
+  color:#4c5c93;
+}
+
+
+.side-cards{display:flex;flex-direction:column;gap:15px;}
+
+.s-card{
+  display:flex;
+  border:1px solid #cfdcff;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.s-card img{
+  width:40%;
+  object-fit:cover;
+}
+
+.s-content{
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.s-content h4{color:#1d2c6b;margin-bottom:6px;}
+.s-content p{font-size:13px;margin-bottom:10px;}
+.s-meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#4c5c93;
+  font-size:13px;
+}
+
+.arrow{font-size:18px;color:#2b6df5;}
+
+
+
+
+
+
+
+@media(max-width:767px){
+  .layout{display:block;}
+  .side-cards{flex-direction:column;}
+}
+
+.featured { display: none; }
+.search-box { display: block; }
+.side-cards { flex-direction: column; }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .search-box { display: none; }  
+
+  .layout { display: block; }
+
+  .side-cards {
+    flex-direction: row; 
+    gap: 20px;
+  }
+
+  .s-card {
+    flex: 1;
+  }
+}
+
+
+@media (min-width: 1024px) {
+
+  .search-box { display: none; }  
+  .featured { display: block; }  
+
+  .layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+  }
+
+  .side-cards {
+    flex-direction: column; 
+  }
+}
